@@ -1,6 +1,6 @@
 # Analog Microphone Preamplifier 2-Layer PCB
 
-## 📌 Introduction
+##  Introduction
 
 **Analog Microphone Preamplifier 2-Layer PCB** is a precision, two-layer printed circuit board designed for **low-noise amplification of electret microphone capsule signals**.  
 The board is fully **analog**, focusing on clean signal integrity, professional-grade microphone preamplification, and flexible filtering options.
@@ -9,7 +9,7 @@ It integrates a **high-performance microphone preamp IC**, **switchable high-pas
 
 ---
 
-## 📑 Table of Contents
+##  Table of Contents
 
 - Introduction  
 - Project Overview  
@@ -25,7 +25,7 @@ It integrates a **high-performance microphone preamp IC**, **switchable high-pas
 
 ---
 
-## 🧩 Project Overview
+##  Project Overview
 
 The goal of this project is to create a **high-quality analog microphone preamplifier PCB** that provides:
 
@@ -39,7 +39,7 @@ The goal of this project is to create a **high-quality analog microphone preampl
 
 ---
 
-## ⚙️ Key Features
+##  Key Features
 
 - Two-layer PCB optimized for analog signals
 - Electret microphone capsule input
@@ -57,7 +57,7 @@ The goal of this project is to create a **high-quality analog microphone preampl
 
 ---
 
-## 🧠 System Architecture
+##  System Architecture
 
 The signal chain is fully analog and follows this structure:
 
@@ -69,9 +69,11 @@ The signal chain is fully analog and follows this structure:
 
 Power is supplied through USB-C, converted to an isolated supply, and regulated to **+15V and −15V** to power the analog stages with minimal noise coupling.
 
+<img width="1588" height="1049" alt="Screenshot 2026-02-11 154502" src="https://github.com/user-attachments/assets/87ff134f-e809-4aa0-b2c2-56b01e30be90" />
+
 ---
 
-## 🔧 Hardware Components
+##  Hardware Components
 
 | Component | Description |
 |--------|------------|
@@ -83,9 +85,12 @@ Power is supplied through USB-C, converted to an isolated supply, and regulated 
 | Output Header | 2-pin analog audio output |
 | Passives | Precision resistors and capacitors |
 
+<img width="1018" height="676" alt="Screenshot 2026-02-11 154521" src="https://github.com/user-attachments/assets/86738d09-8248-4cde-ab1f-4e7c5e3c729d" />
+<img width="734" height="521" alt="Screenshot 2026-02-11 154606" src="https://github.com/user-attachments/assets/fe32420d-72fb-41cc-8461-7e7859cd6f38" />
+
 ---
 
-## 🔌 Interfaces and Connections
+##  Interfaces and Connections
 
 ### Microphone Input
 - Electret capsule connection
@@ -107,7 +112,7 @@ Power is supplied through USB-C, converted to an isolated supply, and regulated 
 
 ---
 
-## 🔋 Power Supply
+##  Power Supply
 
 - USB-C 5V input
 - Isolated DC-DC converter
@@ -119,7 +124,7 @@ Power is supplied through USB-C, converted to an isolated supply, and regulated 
 
 ---
 
-## 🛠 Installation & Assembly
+##  Installation & Assembly
 
 1. Fabricate the two-layer PCB
 2. Solder SMD passive components first
@@ -131,7 +136,7 @@ Power is supplied through USB-C, converted to an isolated supply, and regulated 
 
 ---
 
-## ▶️ Usage
+##  Usage
 
 1. Connect a 5V supply via USB-C
 2. Attach an electret microphone capsule
@@ -142,7 +147,7 @@ Power is supplied through USB-C, converted to an isolated supply, and regulated 
 
 ---
 
-## 🔧 Expansion & Customization
+##  Expansion & Customization
 
 - Alternative filter cutoff frequencies
 - Balanced output stage
@@ -152,11 +157,3 @@ Power is supplied through USB-C, converted to an isolated supply, and regulated 
 
 ---
 
-## 🧪 Troubleshooting
-
-| Issue | Possible Cause |
-|-----|---------------|
-| No output signal | Incorrect mic wiring or bias |
-| Distortion | Gain set too high |
-| Excessive noise | Grounding or isolation issue |
-| Missing ±15V | DC-DC converter or USB power problem |
